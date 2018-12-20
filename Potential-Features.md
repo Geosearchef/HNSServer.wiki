@@ -32,3 +32,4 @@ The hider has top stop moving for some time or else is revealed.
 # Alternate Win Condition
 ### Collecting
 Hider has to collect x amount of resource which spawns randomly.
+A already collected resource only disappears on the seekers screen when one of them is closeby.
