@@ -2,7 +2,7 @@
 ### Reveal time reduction.
 With each reveal the time until the next one is shortened.
 ### Always visible zones.
-When MisterX enters the reveal timers is increased/ reseted.
+When MisterX enters this area the reveal timers is increased/ reseted.
 ### Hideouts
 When MisterX is in a Hideout during the reveal the seekers only get alerted that he is in a hideout but don't see his position.
 ### Seeker Path
