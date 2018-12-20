@@ -1,8 +1,8 @@
 - Items:
-- Black ticket
-- invisible area
-- seeker: confuse hiders
+    - Black ticket
+    - invisible area
+    - seeker: confuse hiders
 - "Resource" spots
-- Increase time till next reveal
-- each reveal the time decreases
-- Capture points?
+    - Increase time till next reveal
+    - each reveal the time decreases
+    - Capture points?
