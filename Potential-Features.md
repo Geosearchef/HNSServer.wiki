@@ -9,6 +9,7 @@ When MisterX is in a Hideout during the reveal the seekers only get alerted that
 Show the seekers paths.
 ### World Boarder
 Simple circular border which causes a penalty when you step outside.
+### Text chat
 
 # Items (Airdops?)
 ## Hider
