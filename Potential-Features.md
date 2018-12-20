@@ -1,25 +1,25 @@
-### General
-# Reveal time reduction.
+# General
+### Reveal time reduction.
 With each reveal the time until the next one is shortened.
-# Always visible zones.
+### Always visible zones.
 When MisterX enters the reveal timers is increased/ reseted.
-# Hideouts
+### Hideouts
 When MisterX is in a Hideout during the reveal the seekers only get alerted that he is in a hideout but don't see his position.
-# Seeker Path
+### Seeker Path
 Show the seekers paths.
-# World Boarder
+### World Boarder
 Simple circular border which causes a penalty when you step outside.
 
-### Items (Airdops?)
+# Items (Airdops?)
 ## Hider
-# Black Ticket
+### Black Ticket
 Skip next reveal. / Resets reveal timer.
 
 ## Seeker
-# Stealth
+### Stealth
 One seeker is briefly invisible.
-# Destraction
+### Destraction
 Spawn an additional fake seeker. / Spawn many fake seekers randomly.
 
-### Alternate Win Condition
+# Alternate Win Condition
 
